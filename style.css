@@ -1,0 +1,479 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+a{
+    text-decoration: none;
+}
+ul,ol{
+    list-style-type: none;
+}
+.navbar{
+    background-color: #F5F7FA;
+    padding-top: 30px;
+}
+
+.navbar-nav .nav-link {
+    color: #18191F;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 500;
+    font-family: "Inter", sans-serif;
+    padding: 0 25px !important;
+}
+
+.banner-left{
+    padding-top: 160px;
+}
+#benner{
+    background-color: #F5F7FA;
+    padding: 96px 144px;
+}
+.banner-left h1 {
+    font-size: 64px;
+    line-height: 76px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    color: #4D4D4D;
+}
+.banner-left h2 {
+    font-size: 64px;
+    line-height: 76px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    color: #4CAF4F;
+}
+.banner-left p {
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    color: #717171;
+    margin-bottom: 32px;
+}
+.banner-left a {
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 500;
+    font-family: "Inter", sans-serif;
+    color: #FFFFFF;
+    background-color: #4CAF4F;
+    border-radius: 4px;
+    padding: 14px 32px;
+}
+
+.banner-right{
+    display: flex;
+}
+
+#client{
+    padding-top: 40px;
+}
+
+.head h2 {
+    font-size: 36px;
+    line-height: 44px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    color: #4D4D4D;
+}
+.head p {
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    color:#717171;
+}
+
+.bars img{
+    padding: 25px 0;
+
+}
+.bars {
+   display: flex;
+   justify-content: space-between;
+
+}
+
+.community h2{
+    padding:0 45px;
+    margin-top: 65px;
+    font-size: 36px;
+    line-height: 44px;
+    font-weight: 600;
+    color: #4D4D4D;
+    font-family: "Inter", sans-serif;
+}
+
+.community p{
+    padding-top: 8px;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    color: #717171;
+}
+
+.members{
+    padding: 24px 32px;
+    margin-top: 16px;
+    box-shadow: 0 6px 35px rgba(0, 0, 0, 0.08)!important;
+    margin-bottom: 42px;
+    border-radius: 8px;
+}
+.members h2{
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 700;
+  color: #4D4D4D;
+  font-family: "Inter", sans-serif;
+  padding-bottom: 8px;
+}
+  
+.members p{
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  color: #717171;
+  font-family: "Inter", sans-serif;
+}
+
+.members img {
+    margin: 0 auto;
+    padding: 16px 101px;
+}
+
+.log_sing a {
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 500;
+    font-family: "Inter", sans-serif;
+    color: #4CAF4F;
+    padding: 10px 20px;
+    margin-right: 10px;
+    transition: all linear .3s;
+}
+
+.log_sing :hover {
+    background-color: #4CAF4F;
+    color: #FFFFFF;
+    border-radius: 6px;
+}
+
+.spending-right h1{
+    font-size: 36px;
+    line-height: 44px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    color: #4D4D4D;
+    padding-right: 30px;
+}
+.spending-right p{
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    color: #717171;
+    margin-bottom: 32px;
+}
+.spending-right a{
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 500;
+    font-family: "Inter", sans-serif;
+    color: #FFFFFF;
+    background-color: #4CAF4F;
+    padding: 14px 32px;
+    border-radius: 4px;
+}
+.spending-right{
+    padding: 82px 0;
+}
+
+
+#help {
+    padding: 64px 0px; background-color: #F5F7FA;
+}
+
+.help-left h1 {
+    font-family: "Inter", sans-serif; font-weight: 600; font-size: 36px; line-height: 44px; color: #4D4D4D; padding-right: 156px;
+}
+
+.help-left h1 span {
+    font-family: "Inter", sans-serif; font-weight: 600; font-size: 36px; line-height: 44px; color: #4CAF4F
+}
+ .help-left p {
+    color: D#18191F; font-family: "Inter", sans-serif; font-weight: 400; font-size: 16px; line-height: 24px; padding-top: 8px;
+ }
+
+.help-right {
+    display: flex; gap: 16px;
+}
+.help-right h1 {
+    font-family: "Inter", sans-serif; font-weight: 700; font-size: 28px; line-height: 36px; color: #4D4D4D; margin-bottom: 0px;
+}
+.help-right p {
+    color: #717171; font-family: "Inter", sans-serif; font-weight: 400; font-size: 16px; line-height: 24px; margin-bottom: 0px;
+}
+.help-right .club {
+    height: 48px; padding: 9px 8px;
+}
+
+#abid{
+    padding: 110px 144px;
+}
+
+#tesla {
+    padding: 48px 144px;
+    background-color: #F5F7FA;
+
+}
+
+.tesla-right p {
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 500;
+    color: #717171;
+    font-family: "Inter", sans-serif;
+}
+.tesla-right h4 {
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 600;
+    color: #4CAF4F;
+    font-family: "Inter", sans-serif;
+}
+
+#British {
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+    color: #89939E;
+    font-family: "Inter", sans-serif;
+    padding-bottom: 32px;
+}
+
+.logos {
+    display: flex;
+    align-items: center;
+    gap: 41px;
+    transition: all linear .3s;
+}
+.logos a :hover {
+    background-color: #E8F5E9;
+    color: #5417D7;
+    border: transparent;
+}
+
+.end-item h1 {
+    font-size: 64px;
+    line-height: 76px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+}
+.demo a {
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 500;
+    font-family: "Inter", sans-serif;
+    background-color: #4CAF4F;
+    border-radius: 4px;
+    padding: 14px 32px;
+    color: #FFFFFF;
+}
+
+.demo {
+    padding: 46px 0;
+    margin-right: 8px;
+}
+.demo a i {
+    padding: 4px 8px;
+}
+
+#item-end{
+    background-color: #F5F7FA;
+    padding: 32px 276px;
+}
+
+#end {
+    background-color: #263238;
+    padding: 64px 165px;
+
+}
+
+.details-left a img {
+    margin-right: 10px;
+    margin-bottom: 40px;
+}
+
+.detail p {
+    color: #F5F7FA;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+}
+.detail-bottom {
+    color: #F5F7FA;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    margin-bottom: 40px;
+}
+
+.social i {
+    width: 32px;
+    height: 32px;
+    background-color: #FFFFFF;
+
+}
+
+.footer-menu {
+    display: flex;
+    flex-direction: column;
+    row-gap: 12px;
+    margin-right: 30px;
+}
+
+.company h3{
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 600;
+    color: #FFFFFF;
+    font-family: "Inter", sans-serif;
+    padding-bottom: 24px;
+}
+
+.footer-menu a {
+    line-height: 20px;
+    font-size: 14px;
+    font-weight: 400;
+    color: #F5F7FA;
+    font-family: "Inter", sans-serif;
+}
+
+.media a {
+    padding: 7.47px 7.47px;
+    color: #FFFFFF;
+    background-color: rgba(255, 255, 255, 0.10) ; 
+    width:32px;
+    height:32px;
+    margin-right: 16px;
+    border-radius: 50%;
+}
+
+.stay-up {
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    color:#FFFFFF;
+    margin-bottom: 24px;
+}
+
+
+
+ .email-wrap{
+    display: flex;
+    align-items: center;
+    background-color:rgba(255, 255, 255, 0.20);
+    border-radius: 8px;
+    padding: 10px 15px;
+    max-width: 400px;
+    margin-top: 10px;
+ }
+
+ .email-wrap input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #FFFFFF;
+    font-size: 16px;
+ }
+
+ .email-wrap input::placeholder{
+    color: #ccc;
+ }
+
+ .email-wrap i {
+    color: #FFFFFF;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+ }
+    
+
+
+
+
+
+/*****meet arrow****/
+/*****meet arrow****/
+.meet-arrow a {
+    padding: 8px 0;
+    color: #4CAF4F;
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+}
+/*****meet arrow****/
+/*****meet arrow****/
+/*****marketing****/
+/*****marketing****/
+#Caring {
+    padding: 48px 144px;
+}
+.marketing h3 {
+    font-size: 36px;
+    line-height: 44px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    color: #4D4D4D;
+}
+.marketing p {
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    color: #717171;
+}
+
+.port-item {
+    padding: 0 25.5px;
+    margin-bottom: 94px;
+}
+
+.port-over {
+    width: 80%;
+    background-color: #F5F7FA;
+    bottom: -20%;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 16px 12px;
+    border-radius: 8px;
+    text-align: center;
+    z-index: 2;
+    position: absolute;
+}
+
+.port-over a {
+    color: #4CAF4F;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+    font-size: 20px;
+    line-height: 28px;
+    font-family: "Inter", sans-serif;
+}
+
+
+/*****marketing****/
+/*****marketing****/
+/*****marketing****/
+/*****marketing****/
+/*****marketing****/
+/*****marketing****/
